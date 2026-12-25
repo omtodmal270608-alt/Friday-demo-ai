@@ -1,0 +1,34 @@
+{
+  "id": "/",
+  "name": "FRIDAY — Personal AI Voice Assistant",
+  "short_name": "FRIDAY",
+  "description": "Multilingual personal AI voice assistant in Marathi, Hindi, and English with hybrid offline commands, natural female AI voice, alarms, notes, and routines.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#05080f",
+  "background_color": "#05080f",
+  "lang": "en-IN",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

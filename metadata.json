@@ -1,0 +1,6 @@
+{
+  "name": "FRIDAY — Personal AI Voice Assistant",
+  "description": "Multilingual (Marathi, Hindi, English) personal AI voice assistant with hybrid offline commands, Gemini intelligence, female AI voice, alarms, notes, reminders, smart home routines, and personal memory.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
